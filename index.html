@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+   
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Student Registration System – register, view, edit, and delete student records including name, student ID, email, and contact number." />
+    <meta name="keywords" content="student, registration, system, records, school, management" />
+    <meta name="author" content="Student Registration System" />
+    <title>Student Registration System | Manage Student Records</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script
+</head>
+
+  <body>
+
+    <header>
+    
+    <nav class="navbar">
+      <div class="navbar__brand">
+        &#127979; EduReg
+      </div>
+ 
+      <!-- Hamburger button for mobile -->
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle navigation">
+        &#9776;
+      </button>
+ 
+      <!-- Nav links -->
+      <ul class="navbar__links" id="nav-links">
+        <li><a href="index.html" class="nav-link active">&#128196; Register</a></li>
+        <li><a href="records.html" class="nav-link">&#128203; View Records</a></li>
+      </ul>
+    </nav>
+   
+ 
+ 
+      <!-- Catchy title reflecting the system's purpose -->
+      <h1>Student <span>Registration</span> System</h1>
+ 
+      <!-- Decorative divider -->
+      <hr />
+ 
+      <!-- Brief description summarising all system functionalities -->
+      <p>
+        A centralised portal to <strong>register</strong> student details,
+        <strong>view</strong> organised records, <strong>edit</strong> existing
+        entries, and <strong>delete</strong> records — all stored securely so
+        data persists even after a page refresh.
+      </p>
+ 
+    </header>
+    <main class="main-wrapper">
+ 
+      <!-- Form box container -->
+      <section class="form-box">
+ 
+        <!-- Form box heading -->
+        <h2 class="form-box__title">
+          <span class="form-box__icon">&#43;</span>
+          Register New Student
+        </h2>
+ 
+        <!-- Student Name field -->
+        <div class="field-group">
+          <label class="field-label" for="student-name">Student Name</label>
+          <input
+            class="field-input"
+            type="text"
+            id="student-name"
+            placeholder="Enter full name (letters only)"
+            autocomplete="off"
+          />
+          <span class="field-error" id="err-name"></span>
+        </div>
+ 
+        <!-- Student ID field -->
+        <div class="field-group">
+          <label class="field-label" for="student-id">Student ID</label>
+          <input
+            class="field-input"
+            type="text"
+            id="student-id"
+            placeholder="Enter numeric student ID"
+            autocomplete="off"
+          />
+          <span class="field-error" id="err-id"></span>
+        </div>
+ 
+        <!-- Email ID field -->
+        <div class="field-group">
+          <label class="field-label" for="student-email">Email ID</label>
+          <input
+            class="field-input"
+            type="email"
+            id="student-email"
+            placeholder="Enter valid email address"
+            autocomplete="off"
+          />
+          <span class="field-error" id="err-email"></span>
+        </div>
+ 
+        <!-- Contact Number field -->
+        <div class="field-group">
+          <label class="field-label" for="student-contact">Contact Number</label>
+          <input
+            class="field-input"
+            type="text"
+            id="student-contact"
+            placeholder="Enter 10-digit contact number"
+            autocomplete="off"
+          />
+          <span class="field-error" id="err-contact"></span>
+        </div>
+ 
+        <!-- Submit button -->
+        <button class="btn-submit" id="submit-btn" type="button">
+          &#10003; &nbsp; Add Student
+        </button>
+ 
+      </section>
+      <!-- ========== END FORM ========== -->
+ 
+    </main>
+  </body>
+
+</html>

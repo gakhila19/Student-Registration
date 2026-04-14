@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="View all registered student records including name, student ID, email ID, and contact number." />
+    <meta name="author" content="Student Registration System" />
+
+    <title>Student Records | Student Registration System</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script
+  </head>
+
+  <body>
+   <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="navbar">
+      <div class="navbar__brand">
+        &#127979; EduReg
+      </div>
+
+      <!-- Hamburger button for mobile -->
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle navigation">
+        &#9776;
+      </button>
+
+      <!-- Nav links — "View Records" is active on this page -->
+      <ul class="navbar__links" id="nav-links">
+        <li><a href="index.html" class="nav-link">&#128196; Register</a></li>
+        <li><a href="records.html" class="nav-link active">&#128203; View Records</a></li>
+      </ul>
+    </nav>
+    <!-- ========== END NAVIGATION BAR ========== -->
+
+
+    <!-- ========== DISPLAY SECTION ========== -->
+    <main class="records-wrapper">
+
+      <!-- Page heading -->
+      <div class="records-header">
+        <div>
+          <h2 class="records-title">&#128203; Student Records</h2>
+          <p class="records-subtitle">All registered students are listed below.</p>
+        </div>
+        <!-- Live count badge — updated by JS -->
+        <span class="records-count" id="records-count">0 Students</span>
+      </div>
+
+      <!-- Search bar to filter records -->
+      <div class="search-bar">
+        <span class="search-bar__icon">&#128269;</span>
+        <input
+          class="search-bar__input"
+          type="text"
+          id="search-input"
+          placeholder="Search by name, ID or email…"
+          aria-label="Search students"
+        />
+      </div>
+
+      <!-- ── Desktop / Tablet: Table view ── -->
+      <div class="table-wrapper" id="table-wrapper">
+        <table class="records-table" id="records-table" aria-label="Student records">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Student Name</th>
+              <th scope="col">Student ID</th>
+              <th scope="col">Email ID</th>
+              <th scope="col">Contact No.</th>
+            </tr>
+          </thead>
+          <tbody id="records-tbody">
+            <!-- Rows injected by JS -->
+          </tbody>
+        </table>
+
+        <!-- Empty state shown when no records exist -->
+        <div class="empty-state" id="empty-state">
+          <p class="empty-state__icon">&#128393;</p>
+          <p class="empty-state__text">No students registered yet.</p>
+          <a href="index.html" class="empty-state__link">&#43; Register a Student</a>
+        </div>
+      </div>
+
+      <!-- ── Mobile: Card view (same data, card layout) ── -->
+      <div class="cards-wrapper" id="cards-wrapper">
+        <!-- Cards injected by JS -->
+      </div>
+
+    </main>
+    
+  </body>
+
+</html>
