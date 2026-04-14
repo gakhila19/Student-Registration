@@ -110,45 +110,6 @@ cd student-registration-system
 - **Dynamic Scrollbar** — `style.overflowY` and `style.maxHeight` set via JS
 - **XSS Prevention** — `createTextNode` + `innerHTML` escaping
 
----
-
-## 📤 GitHub Commit Guide
-
-Each file must have its **own separate commit** as required:
-
-```bash
-# 1. Initialize repository
-git init
-git remote add origin https://github.com/YOUR_USERNAME/student-registration-system.git
-
-# 2. Commit HTML files separately
-git add index.html
-git commit -m "feat: add index.html — registration page structure"
-
-git add records.html
-git commit -m "feat: add records.html — student display page structure"
-
-# 3. Commit CSS
-git add style.css
-git commit -m "feat: add style.css — full styling and responsive design"
-
-# 4. Commit JavaScript
-git add script.js
-git commit -m "feat: add script.js — all JavaScript functionality"
-
-# 5. Commit README
-git add README.md
-git commit -m "docs: add README.md — project documentation"
-
-# 6. Push to GitHub
-git push -u origin main
-```
-
-> ⚠️ A single commit containing all files will lead to **mark deduction**.
-> Each file must be committed individually as shown above.
-
----
-
 ## ✅ Validation Rules Summary
 
 | Field | Rule |
@@ -171,4 +132,6 @@ Built as part of an Internshala JavaScript DOM Manipulation Assignment.
 ## 📄 License
 
 This project is created for educational purposes as part of an assignment submission.
-
+=======
+# Student-Registration
+>>>>>>> 0095b389e65b6f9f3b43543506cc477f5e3891fe
