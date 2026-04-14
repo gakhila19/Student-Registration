@@ -171,3 +171,4 @@ Built as part of an Internshala JavaScript DOM Manipulation Assignment.
 ## 📄 License
 
 This project is created for educational purposes as part of an assignment submission.
+
